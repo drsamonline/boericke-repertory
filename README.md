@@ -2,6 +2,12 @@
 
 # Boericke's Repertory
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="boericke-repertory — Boericke's Repertory as a free, offline single-file web app — a searchable clinical repertory and repertorisation tool, after Oscar E. Boericke, M.D. (1927)." width="100%">
+</p>
+<!-- visual:end -->
+
 <img src="docs/assets/badge-rubrics.svg" alt="rubrics: 6,110" height="22"> <img src="docs/assets/badge-remedies.svg" alt="remedies: 1,461" height="22"> <img src="docs/assets/badge-chapters.svg" alt="chapters: 25" height="22"> <img src="docs/assets/badge-offline.svg" alt="offline: no network" height="22"> <img src="docs/assets/badge-deps.svg" alt="dependencies: 0 runtime" height="22"> <img src="docs/assets/badge-file.svg" alt="single file: 903 kB" height="22"> <img src="docs/assets/badge-licence.svg" alt="licence: free use, attribution required" height="22">
 
 ### A classic clinical repertory, made searchable — one HTML file, offline, no account, no server
